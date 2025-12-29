@@ -1,4 +1,4 @@
-# Sri Haran S — Portfolio
+# Sri charan S — Portfolio
 
 A simple, responsive personal portfolio website built with HTML and CSS. This repository contains a single-page site (`index.html`) showcasing skills, projects, and contact information.
 
